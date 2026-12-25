@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy | Online Store</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#">ShopEasy</a>
+  <input id="search" type="search" placeholder="Search products..." aria-label="Search products">
+  <div class="actions"><button id="loginOpen">Login</button><button id="registerOpen">Register</button><button id="cartOpen">Cart (<span id="cartCount">0</span>)</button><button id="logoutBtn" class="hidden">Logout</button></div>
+</header>
+<section class="hero"><div><p class="eyebrow">EVERYDAY ESSENTIALS</p><h1>Find something<br>you’ll love.</h1><p>Discover useful products at simple prices.</p><a href="#products" class="primary-link">Shop products</a></div></section>
+<main id="products" class="container"><div class="section-heading"><div><p class="eyebrow">OUR COLLECTION</p><h2>Popular products</h2></div><select id="category"><option value="">All categories</option><option>Electronics</option><option>Accessories</option><option>Fashion</option><option>Home</option></select></div><p id="notice" role="status"></p><div id="productGrid" class="product-grid"></div></main>
+
+<div id="detailsModal" class="modal hidden"><div class="modal-card"><button class="close" data-close="detailsModal">×</button><div id="productDetails"></div></div></div>
+<div id="authModal" class="modal hidden"><div class="modal-card"><button class="close" data-close="authModal">×</button><h2 id="authTitle">Login</h2><form id="authForm"><input id="authName" placeholder="Full name" class="hidden"><input id="authEmail" type="email" placeholder="Email" required><input id="authPassword" type="password" placeholder="Password (minimum 6 characters)" required><button class="primary" id="authSubmit">Login</button></form><p id="authMessage"></p></div></div>
+
+<div id="cartModal" class="modal hidden"><div class="modal-card wide"><button class="close" data-close="cartModal">×</button><h2>Your shopping cart</h2><div id="cartItems"></div><h3 id="cartTotal">Total: ₹0</h3><textarea id="deliveryAddress" placeholder="Enter your complete delivery address"></textarea><button id="checkoutBtn" class="primary">Place order</button><p id="cartMessage"></p></div></div>
+<footer><p>ShopEasy — CodeAlpha Full Stack Development Internship Project</p></footer>
+<script src="app.js"></script>
+</body></html>
